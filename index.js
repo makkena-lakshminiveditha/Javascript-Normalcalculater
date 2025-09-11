@@ -35,7 +35,7 @@ function add(){
 function sub(){
     text.value+="-"
 }
-function div(){
+function divi(){
     text.value += "/";
 }
 function mult(){
